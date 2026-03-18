@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do Pro</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>To-Do Pro</h1>
+
+    <form class="task-form" id="taskForm">
+      <input type="text" id="taskInput" placeholder="Nova tarefa..." maxlength="255" />
+      <div class="schedule-row">
+        <div class="field-group">
+          <label for="taskDate">Data</label>
+          <input type="date" id="taskDate" />
+        </div>
+        <div class="field-group">
+          <label for="taskTime">Hora</label>
+          <input type="time" id="taskTime" />
+        </div>
+      </div>
+      <button type="submit" class="primary-btn">Adicionar tarefa</button>
+    </form>
+
+    <p id="feedback" class="feedback"></p>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

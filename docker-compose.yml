@@ -1,0 +1,18 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    container_name: todo-backend
+    expose:
+      - "25000"
+    ports:
+      - "25000:25000"
+
+  frontend:
+    build:
+      context: ./frontend
+    container_name: todo-frontend
+    depends_on:
+      - backend
+    ports:
+      - "8081:8080"
